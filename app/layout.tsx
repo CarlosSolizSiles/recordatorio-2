@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import MenuBar from "@/components/MenuBar";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +28,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <div className="min-h-screen bg-linear-to-br from-[#0f172a] via-[#111827] to-[#0b1120] text-slate-200">
+          {children}
+        </div>
+
+        <MenuBar />
       </body>
     </html>
   );
